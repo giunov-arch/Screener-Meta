@@ -1,33 +1,33 @@
 Ticker,TickerYahoo,Nome,Settore,Prezzo,PE,PB,ROE,DivYield,DebtEquity,MarketCapMld,CET1,SMA50,SMA200,DistSMA200,Dist52w,BarreCount,TargetPrice,TargetLow,TargetHigh,NumAnalisti,Buy,Hold,Sell,Rating,Upside,FonteFondamentali,FonteConsenso
-ENI,ENI.MI,Eni,Energy,24.53,8.2,0.85,11.5,6.5,0.42,47.5,,25.1,23.63,3.83,-11.28,505,,,,,,,,,,universo.json,fallback
-ENEL,ENEL.MI,Enel,Utilities,9.995,11.5,1.75,14.8,5.8,1.25,68.0,,9.62,9.59,4.28,-2.77,505,,,,,,,,,,universo.json,fallback
-ISP,ISP.MI,Intesa Sanpaolo,Banche,5.705,7.8,0.95,13.2,7.2,,62.0,13.8,5.91,6.06,-5.89,-17.52,505,,,,,,,,,,universo.json,fallback
-UCG,UCG.MI,UniCredit,Banche,80.45,6.9,0.72,14.5,6.8,,58.0,16.1,77.58,76.46,5.21,-6.62,505,,,,,,,,,,universo.json,fallback
-G,G.MI,Generali,Assicurazioni,45.27,9.5,1.1,11.0,5.5,,32.0,,43.72,41.53,9.01,-1.99,505,,,,,,,,,,universo.json,fallback
-RACE,RACE.MI,Ferrari,Auto Luxury,383.9,42.0,14.5,38.0,0.7,0.55,70.0,,366.75,333.31,15.18,0.0,505,,,,,,,,,,universo.json,fallback
-LDO,LDO.MI,Leonardo,Difesa,60.49,14.2,1.4,9.5,1.8,0.65,12.5,,51.94,52.93,14.28,-5.87,505,,,,,,,,,,universo.json,fallback
-PRY,PRY.MI,Prysmian,Industriali,103.15,18.0,3.2,18.0,2.5,0.75,14.0,,105.41,122.78,-15.99,-34.26,505,,,,,,,,,,universo.json,fallback
-SRG,SRG.MI,Snam,Utilities,5.952,13.5,1.5,11.0,5.2,1.1,15.0,,6.07,6.12,-2.77,-12.57,505,,,,,,,,,,universo.json,fallback
-TRN,TRN.MI,Terna,Utilities,9.43,18.5,2.8,15.5,4.2,1.3,14.5,,9.52,9.78,-3.61,-9.2,505,,,,,,,,,,universo.json,fallback
-PST,PST.MI,Poste Italiane,Servizi,24.74,9.8,1.3,13.5,6.0,,14.0,,24.26,25.09,-1.41,-15.36,505,,,,,,,,,,universo.json,fallback
-MB,MB.MI,Mediobanca,Banche,26.28,8.5,0.85,11.5,6.2,,11.0,15.2,25.98,24.64,6.67,-9.54,505,,,,,,,,,,universo.json,fallback
-NEXI,NEXI.MI,Nexi,Tecnologia,4.499,22.0,0.8,3.5,0.0,1.4,6.5,,4.39,3.96,13.53,-3.62,505,,,,,,,,,,universo.json,fallback
-CPR,CPR.MI,Campari,Consumer,7.014,28.0,4.5,15.0,1.0,0.6,9.5,,6.78,6.09,15.2,-3.47,505,,,,,,,,,,universo.json,fallback
-BC,BC.MI,Brunello Cucinelli,Lusso,70.0,52.0,10.5,20.0,0.8,0.3,5.8,,84.58,83.04,-15.7,-29.59,505,,,,,,,,,,universo.json,fallback
-MONC,MONC.MI,Moncler,Lusso,35.68,24.0,5.5,24.0,1.5,0.1,14.5,,41.14,47.93,-25.56,-39.07,505,,,,,,,,,,universo.json,fallback
-AMP,AMP.MI,Amplifon,Healthcare,13.215,26.0,4.2,16.5,0.9,0.7,5.2,,12.2,11.12,18.8,-6.54,505,,,,,,,,,,universo.json,fallback
-BZU,BZU.MI,Buzzi Unicem,Materiali,43.99,9.0,0.9,10.5,3.8,0.2,5.5,,42.52,42.9,2.55,-19.28,505,,,,,,,,,,universo.json,fallback
-IP,IP.MI,Interpump,Industriali,41.28,18.5,3.0,16.0,1.2,0.4,4.2,,38.27,36.08,14.42,-19.06,505,,,,,,,,,,universo.json,fallback
-AZM,AZM.MI,Azimut,Asset Management,36.76,11.0,2.5,22.0,5.5,0.1,3.0,,35.85,36.28,1.31,-8.05,505,,,,,,,,,,universo.json,fallback
-SPM,SPM.MI,Saipem,Energy,5.342,18.0,1.2,6.5,0.0,0.8,4.5,,4.6,4.37,22.21,0.0,505,,,,,,,,,,universo.json,fallback
-TEN,TEN.MI,Tenaris,Energy,28.65,6.5,0.85,13.5,6.5,0.05,14.0,,26.51,25.4,12.81,0.0,505,,,,,,,,,,universo.json,fallback
-TIT,TIT.MI,Telecom Italia,TLC,6.0,,0.4,-2.0,0.0,1.8,4.8,,5.63,6.79,-11.66,-26.28,505,,,,,,,,,,universo.json,fallback
-BPE,BPE.MI,BPER Banca,Banche,12.562,6.2,0.55,10.5,7.5,,6.2,14.5,12.73,13.03,-3.56,-15.32,505,,,,,,,,,,universo.json,fallback
-BMPS,BMPS.MI,MPS,Banche,10.912,5.8,0.48,9.5,5.0,,5.5,18.2,10.95,10.44,4.47,-9.34,505,,,,,,,,,,universo.json,fallback
-BAMI,BAMI.MI,Banco BPM,Banche,14.34,5.5,0.58,12.5,8.0,,8.8,14.2,13.85,14.36,-0.12,-16.53,505,,,,,,,,,,universo.json,fallback
+ENI,ENI.MI,Eni,Energy,24.47,8.2,0.85,11.5,6.5,0.42,47.5,,25.07,23.64,3.53,-11.5,506,,,,,,,,,,universo.json,fallback
+ENEL,ENEL.MI,Enel,Utilities,10.078,11.5,1.75,14.8,5.8,1.25,68.0,,9.64,9.59,5.12,-1.96,506,,,,,,,,,,universo.json,fallback
+ISP,ISP.MI,Intesa Sanpaolo,Banche,5.785,7.8,0.95,13.2,7.2,,62.0,13.8,5.9,6.07,-4.62,-16.37,506,,,,,,,,,,universo.json,fallback
+UCG,UCG.MI,UniCredit,Banche,81.77,6.9,0.72,14.5,6.8,,58.0,16.1,77.68,76.55,6.81,-5.08,506,,,,,,,,,,universo.json,fallback
+G,G.MI,Generali,Assicurazioni,45.91,9.5,1.1,11.0,5.5,,32.0,,43.8,41.59,10.4,-0.61,506,,,,,,,,,,universo.json,fallback
+RACE,RACE.MI,Ferrari,Auto Luxury,385.35,42.0,14.5,38.0,0.7,0.55,70.0,,367.49,333.79,15.45,0.0,506,,,,,,,,,,universo.json,fallback
+LDO,LDO.MI,Leonardo,Difesa,61.29,14.2,1.4,9.5,1.8,0.65,12.5,,52.22,52.92,15.82,-4.62,506,,,,,,,,,,universo.json,fallback
+PRY,PRY.MI,Prysmian,Industriali,105.05,18.0,3.2,18.0,2.5,0.75,14.0,,105.25,122.81,-14.46,-33.05,506,,,,,,,,,,universo.json,fallback
+SRG,SRG.MI,Snam,Utilities,6.026,13.5,1.5,11.0,5.2,1.1,15.0,,6.07,6.12,-1.52,-11.49,506,,,,,,,,,,universo.json,fallback
+TRN,TRN.MI,Terna,Utilities,9.55,18.5,2.8,15.5,4.2,1.3,14.5,,9.52,9.78,-2.36,-8.04,506,,,,,,,,,,universo.json,fallback
+PST,PST.MI,Poste Italiane,Servizi,24.98,9.8,1.3,13.5,6.0,,14.0,,24.27,25.11,-0.53,-14.54,506,,,,,,,,,,universo.json,fallback
+MB,MB.MI,Mediobanca,Banche,26.68,8.5,0.85,11.5,6.2,,11.0,15.2,26.0,24.69,8.06,-8.16,506,,,,,,,,,,universo.json,fallback
+NEXI,NEXI.MI,Nexi,Tecnologia,4.465,22.0,0.8,3.5,0.0,1.4,6.5,,4.39,3.97,12.46,-4.35,506,,,,,,,,,,universo.json,fallback
+CPR,CPR.MI,Campari,Consumer,7.008,28.0,4.5,15.0,1.0,0.6,9.5,,6.79,6.09,15.02,-3.55,506,,,,,,,,,,universo.json,fallback
+BC,BC.MI,Brunello Cucinelli,Lusso,71.46,52.0,10.5,20.0,0.8,0.3,5.8,,84.35,83.04,-13.95,-28.12,506,,,,,,,,,,universo.json,fallback
+MONC,MONC.MI,Moncler,Lusso,35.9,24.0,5.5,24.0,1.5,0.1,14.5,,40.96,47.85,-24.97,-38.7,506,,,,,,,,,,universo.json,fallback
+AMP,AMP.MI,Amplifon,Healthcare,13.13,26.0,4.2,16.5,0.9,0.7,5.2,,12.22,11.14,17.9,-7.14,506,,,,,,,,,,universo.json,fallback
+BZU,BZU.MI,Buzzi Unicem,Materiali,44.61,9.0,0.9,10.5,3.8,0.2,5.5,,42.68,42.91,3.97,-18.15,506,,,,,,,,,,universo.json,fallback
+IP,IP.MI,Interpump,Industriali,41.54,18.5,3.0,16.0,1.2,0.4,4.2,,38.38,36.12,15.0,-18.55,506,,,,,,,,,,universo.json,fallback
+AZM,AZM.MI,Azimut,Asset Management,37.12,11.0,2.5,22.0,5.5,0.1,3.0,,35.88,36.31,2.23,-7.15,506,,,,,,,,,,universo.json,fallback
+SPM,SPM.MI,Saipem,Energy,5.374,18.0,1.2,6.5,0.0,0.8,4.5,,4.62,4.38,22.66,0.0,506,,,,,,,,,,universo.json,fallback
+TEN,TEN.MI,Tenaris,Energy,29.09,6.5,0.85,13.5,6.5,0.05,14.0,,26.57,25.43,14.41,0.0,506,,,,,,,,,,universo.json,fallback
+TIT,TIT.MI,Telecom Italia,TLC,6.032,,0.4,-2.0,0.0,1.8,4.8,,5.64,6.79,-11.2,-25.89,506,,,,,,,,,,universo.json,fallback
+BPE,BPE.MI,BPER Banca,Banche,12.75,6.2,0.55,10.5,7.5,,6.2,14.5,12.72,13.03,-2.19,-14.05,506,,,,,,,,,,universo.json,fallback
+BMPS,BMPS.MI,MPS,Banche,11.044,5.8,0.48,9.5,5.0,,5.5,18.2,10.95,10.46,5.54,-8.24,506,,,,,,,,,,universo.json,fallback
+BAMI,BAMI.MI,Banco BPM,Banche,14.43,5.5,0.58,12.5,8.0,,8.8,14.2,13.85,14.37,0.41,-16.01,506,,,,,,,,,,universo.json,fallback
 REC,REC.MI,Recordati,Healthcare,52.75,21.0,4.2,20.5,2.2,0.55,10.5,,52.9,52.75,0.0,-1.95,93,,,,,,,,,,universo.json,fallback
-DIA,DIA.MI,Diasorin,Healthcare,79.6,24.0,2.2,9.0,1.2,0.65,4.8,,79.36,71.59,11.18,-6.9,505,,,,,,,,,,universo.json,fallback
-IG,IG.MI,Italgas,Utilities,9.088,12.0,1.6,13.5,5.5,0.95,4.5,,9.02,9.46,-3.92,-18.71,505,,,,,,,,,,universo.json,fallback
-HER,HER.MI,Hera,Utilities,3.764,13.5,1.2,9.0,4.8,0.85,4.8,,3.67,3.79,-0.65,-14.96,505,,,,,,,,,,universo.json,fallback
-ERG,ERG.MI,ERG,Utilities,23.88,16.0,1.8,11.5,4.0,0.75,3.2,,22.7,22.6,5.66,-4.25,505,,,,,,,,,,universo.json,fallback
-A2A,A2A.MI,A2A,Utilities,2.172,11.5,1.1,10.0,5.2,0.9,5.5,,2.29,2.31,-6.17,-17.0,505,,,,,,,,,,universo.json,fallback
+DIA,DIA.MI,Diasorin,Healthcare,79.78,24.0,2.2,9.0,1.2,0.65,4.8,,79.39,71.67,11.31,-6.69,506,,,,,,,,,,universo.json,fallback
+IG,IG.MI,Italgas,Utilities,9.252,12.0,1.6,13.5,5.5,0.95,4.5,,9.04,9.45,-2.13,-17.25,506,,,,,,,,,,universo.json,fallback
+HER,HER.MI,Hera,Utilities,3.772,13.5,1.2,9.0,4.8,0.85,4.8,,3.68,3.79,-0.4,-14.78,506,,,,,,,,,,universo.json,fallback
+ERG,ERG.MI,ERG,Utilities,24.24,16.0,1.8,11.5,4.0,0.75,3.2,,22.75,22.61,7.19,-2.81,506,,,,,,,,,,universo.json,fallback
+A2A,A2A.MI,A2A,Utilities,2.195,11.5,1.1,10.0,5.2,0.9,5.5,,2.29,2.31,-5.14,-16.13,506,,,,,,,,,,universo.json,fallback
